@@ -1,6 +1,27 @@
 ## Where to Begin
 Wordy code must written inside a `.w` file. 
 
+## Comments
+Comments in Wordy follow the C-style family of languages.
+In other words, they use `//comment` and `/* comment */`
+
+Comments don't do anything. They're completely ignored by the Wordy Interpreter.
+
+Here are some examples:
+```
+//I'm a single line comment
+```
+```
+/*
+I'm 
+a 
+multi-line
+comment
+
+let a = 10; <-- this variable is never created since it's in a comment!
+*/
+```
+
 ## Variables
 
 Variables in Wordy can be assigned any object of any type at any time. (Hence dynamic typing)
@@ -11,7 +32,18 @@ let a = 10;
 a = "hello";
 ```
 
-All Wordy variables are gloablly referrable.
+To declare a variable that can't be re-assigned, use the `const` keyword:
+```
+let const a = 10;
+a = "hello";  //error!
+```
+
+Variables that aren't assigned a value initially are assigned the value `null`. Referring to a variable that holds the `null` value will throw an error.
+```
+let a;  //a is null
+```
+
+All Wordy variables are globally referable.
 
 ## Functions
 Function declarations in Wordy require the `function` keyword as such:
