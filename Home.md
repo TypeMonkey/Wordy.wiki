@@ -1,7 +1,3 @@
-# Wordy
-Wordy is dynamically typed programming language that runs on the Java Virtual Machine.
-
-Actually, Wordy is created entirely in Java. 
 
 ## History 
 Ever since my Junior year of highschool, I've always been fascinated with language construction. However, it only took me now - my third year of university - to actually complete my first language. 
