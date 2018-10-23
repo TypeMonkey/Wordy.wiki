@@ -1,3 +1,6 @@
+## Where to Begin
+Wordy code must written inside a `.w` file. 
+
 ## Variables
 
 Variables in Wordy can be assigned any object of any type at any time. (Hence dynamic typing)
