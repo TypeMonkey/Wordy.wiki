@@ -1,3 +1,5 @@
+First, I'd like to thank Bob Nystrom and their work with [Crafting Interpreters](http://www.craftinginterpreters.com/). This online book has been the source of my inspiration and is the reason I decided to work on my language again after a two year break.
+
 
 ## History 
 Ever since my Junior year of highschool, I've always been fascinated with language construction. However, it only took me now - my third year of university - to actually complete my first language. 
